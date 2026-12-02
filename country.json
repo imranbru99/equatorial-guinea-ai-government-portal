@@ -1,0 +1,1403 @@
+{
+  "name": "Equatorial Guinea",
+  "slug": "equatorial-guinea",
+  "iso2": "GQ",
+  "accent": "#3E9A00",
+  "capital": "Malabo",
+  "officialName": "República de Guinea Ecuatorial",
+  "tagline": "Malabo and Ciudad de la Paz, through the Obiang council of ministers.",
+  "population": "About 1.7 million",
+  "departmentsOnline": 25,
+  "languages": [
+    "Spanish",
+    "French",
+    "Portuguese"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "The Obiang council, including fisheries, hydrocarbons and civil aviation.",
+    "Province, district and municipality, including Djibloho and Annobón.",
+    "Spanish ministry names as they appear on the council list."
+  ],
+  "priorityServices": [
+    "educacion",
+    "presidencia",
+    "integracion",
+    "seguridad",
+    "exteriores",
+    "justicia"
+  ],
+  "nationalFocus": "Keep schools with the education ministry and clinics with health and social welfare, and keep hydrocarbons as their own desk.",
+  "geo": {
+    "levels": [
+      "Provincia",
+      "Distrito",
+      "Municipio"
+    ],
+    "regions": [
+      {
+        "name": "Bioko Norte",
+        "districts": [
+          {
+            "name": "Malabo",
+            "areas": [
+              "Malabo",
+              "Baney",
+              "Rebola"
+            ]
+          },
+          {
+            "name": "Baney",
+            "areas": [
+              "Baney",
+              "Santiago de Baney"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bioko Sur",
+        "districts": [
+          {
+            "name": "Luba",
+            "areas": [
+              "Luba",
+              "Batete"
+            ]
+          },
+          {
+            "name": "Riaba",
+            "areas": [
+              "Riaba",
+              "Moka"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Litoral",
+        "districts": [
+          {
+            "name": "Bata",
+            "areas": [
+              "Bata",
+              "Mbini"
+            ]
+          },
+          {
+            "name": "Cogo",
+            "areas": [
+              "Cogo",
+              "Kogo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Djibloho",
+        "districts": [
+          {
+            "name": "Ciudad de la Paz",
+            "areas": [
+              "Ciudad de la Paz",
+              "Moca"
+            ]
+          },
+          {
+            "name": "Djibloho",
+            "areas": [
+              "Djibloho",
+              "Añisoc"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Centro Sur",
+        "districts": [
+          {
+            "name": "Evinayong",
+            "areas": [
+              "Evinayong",
+              "Bicurga"
+            ]
+          },
+          {
+            "name": "Niefang",
+            "areas": [
+              "Niefang",
+              "Nkimi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wele-Nzas",
+        "districts": [
+          {
+            "name": "Mongomo",
+            "areas": [
+              "Mongomo",
+              "Mongomeyen"
+            ]
+          },
+          {
+            "name": "Añisok",
+            "areas": [
+              "Añisok",
+              "Aconibe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kié-Ntem",
+        "districts": [
+          {
+            "name": "Ebebiyín",
+            "areas": [
+              "Ebebiyín",
+              "Bidjabidján"
+            ]
+          },
+          {
+            "name": "Micomeseng",
+            "areas": [
+              "Micomeseng",
+              "Ncue"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Annobón",
+        "districts": [
+          {
+            "name": "San Antonio de Palé",
+            "areas": [
+              "San Antonio de Palé",
+              "Mabana"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic dominated by one party. The president is head of state and the prime minister leads the Council of Ministers.",
+  "executive": "President Teodoro Obiang Nguema Mbasogo is head of state and Prime Minister Manuel Osa Nsue Nsua leads the Council of Ministers. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Equatorial Guinea services for President Obiang and Prime Minister Manuel Osa Nsue Nsua: health, education, fisheries and hydrocarbons, from Malabo to the eight provinces.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Equatorial_Guinea_Council_of_Ministers",
+    "https://www.guineaecuatorialpress.com/"
+  ],
+  "ministries": [
+    {
+      "slug": "educacion",
+      "name": "Ministerio de Educación, Enseñanza Universitaria y Deportes (Education, University and Sports)",
+      "description": "Ministerio de Educación, Enseñanza Universitaria y Deportes (Education, University and Sports) is the desk residents of República de Guinea Ecuatorial use for Matrícula escolar, Título universitario, and Licencia federativa. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Matrícula escolar",
+          "description": "Matrícula escolar is a live service of Ministerio de Educación, Enseñanza Universitaria y Deportes (Education, University and Sports). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Título universitario",
+          "description": "Título universitario is a live service of Ministerio de Educación, Enseñanza Universitaria y Deportes (Education, University and Sports). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia federativa",
+          "description": "Licencia federativa is a live service of Ministerio de Educación, Enseñanza Universitaria y Deportes (Education, University and Sports). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Matrícula escolar file was sent back because the name on the form does not match the civil register used by Ministerio de Educación, Enseñanza Universitaria y Deportes (Education, University and Sports).",
+        "The receipt for Título universitario is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Licencia federativa without travelling twice."
+      ],
+      "documentTips": [
+        "For Matrícula escolar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Título universitario, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Matrícula escolar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Educación, Enseñanza Universitaria y Deportes (Education, University and Sports). Ask whether Matrícula escolar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Matrícula escolar with the name and date already held for Título universitario."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Licencia federativa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "presidencia",
+      "name": "Ministerio de Estado ante la Presidencia (Missions at the Presidency)",
+      "description": "Ministerio de Estado ante la Presidencia (Missions at the Presidency) is the desk residents of República de Guinea Ecuatorial use for Misión presidencial, Oficio de la Presidencia, and Agenda del Consejo. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Misión presidencial",
+          "description": "Misión presidencial is a live service of Ministerio de Estado ante la Presidencia (Missions at the Presidency). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Oficio de la Presidencia",
+          "description": "Oficio de la Presidencia is a live service of Ministerio de Estado ante la Presidencia (Missions at the Presidency). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Agenda del Consejo",
+          "description": "Agenda del Consejo is a live service of Ministerio de Estado ante la Presidencia (Missions at the Presidency). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Misión presidencial file was sent back because the name on the form does not match the civil register used by Ministerio de Estado ante la Presidencia (Missions at the Presidency).",
+        "The receipt for Oficio de la Presidencia is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Agenda del Consejo without travelling twice."
+      ],
+      "documentTips": [
+        "For Misión presidencial, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Oficio de la Presidencia, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Misión presidencial",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Estado ante la Presidencia (Missions at the Presidency). Ask whether Misión presidencial is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Misión presidencial with the name and date already held for Oficio de la Presidencia."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Agenda del Consejo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "integracion",
+      "name": "Ministerio de Estado de Integración Regional (Regional Integration)",
+      "description": "Ministerio de Estado de Integración Regional (Regional Integration) is the desk residents of República de Guinea Ecuatorial use for Certificado de origen CEMAC, Protocolo regional, and Credencial de integración. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Certificado de origen CEMAC",
+          "description": "Certificado de origen CEMAC is a live service of Ministerio de Estado de Integración Regional (Regional Integration). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Protocolo regional",
+          "description": "Protocolo regional is a live service of Ministerio de Estado de Integración Regional (Regional Integration). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Credencial de integración",
+          "description": "Credencial de integración is a live service of Ministerio de Estado de Integración Regional (Regional Integration). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Certificado de origen CEMAC file was sent back because the name on the form does not match the civil register used by Ministerio de Estado de Integración Regional (Regional Integration).",
+        "The receipt for Protocolo regional is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Credencial de integración without travelling twice."
+      ],
+      "documentTips": [
+        "For Certificado de origen CEMAC, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Protocolo regional, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificado de origen CEMAC",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Estado de Integración Regional (Regional Integration). Ask whether Certificado de origen CEMAC is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Certificado de origen CEMAC with the name and date already held for Protocolo regional."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Credencial de integración."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seguridad",
+      "name": "Ministerio de Estado de Seguridad Nacional (National Security)",
+      "description": "Ministerio de Estado de Seguridad Nacional (National Security) is the desk residents of República de Guinea Ecuatorial use for Cédula de identidad, Autorización de reunión, and Certificado de residencia. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Cédula de identidad",
+          "description": "Cédula de identidad is a live service of Ministerio de Estado de Seguridad Nacional (National Security). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorización de reunión",
+          "description": "Autorización de reunión is a live service of Ministerio de Estado de Seguridad Nacional (National Security). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificado de residencia",
+          "description": "Certificado de residencia is a live service of Ministerio de Estado de Seguridad Nacional (National Security). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cédula de identidad file was sent back because the name on the form does not match the civil register used by Ministerio de Estado de Seguridad Nacional (National Security).",
+        "The receipt for Autorización de reunión is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Certificado de residencia without travelling twice."
+      ],
+      "documentTips": [
+        "For Cédula de identidad, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Autorización de reunión, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cédula de identidad",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Estado de Seguridad Nacional (National Security). Ask whether Cédula de identidad is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cédula de identidad with the name and date already held for Autorización de reunión."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Certificado de residencia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exteriores",
+      "name": "Ministerio de Asuntos Exteriores y Cooperación Internacional (Foreign Affairs)",
+      "description": "Ministerio de Asuntos Exteriores y Cooperación Internacional (Foreign Affairs) is the desk residents of República de Guinea Ecuatorial use for Pasaporte, Legalización, and Tarjeta consular. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Pasaporte",
+          "description": "Pasaporte is a live service of Ministerio de Asuntos Exteriores y Cooperación Internacional (Foreign Affairs). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legalización",
+          "description": "Legalización is a live service of Ministerio de Asuntos Exteriores y Cooperación Internacional (Foreign Affairs). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tarjeta consular",
+          "description": "Tarjeta consular is a live service of Ministerio de Asuntos Exteriores y Cooperación Internacional (Foreign Affairs). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pasaporte file was sent back because the name on the form does not match the civil register used by Ministerio de Asuntos Exteriores y Cooperación Internacional (Foreign Affairs).",
+        "The receipt for Legalización is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Tarjeta consular without travelling twice."
+      ],
+      "documentTips": [
+        "For Pasaporte, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Legalización, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pasaporte",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Asuntos Exteriores y Cooperación Internacional (Foreign Affairs). Ask whether Pasaporte is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pasaporte with the name and date already held for Legalización."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Tarjeta consular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justicia",
+      "name": "Ministerio de Justicia, Culto e Instituciones Penitenciarias (Justice and Worship)",
+      "description": "Ministerio de Justicia, Culto e Instituciones Penitenciarias (Justice and Worship) is the desk residents of República de Guinea Ecuatorial use for Certificado de antecedentes, Acta del registro civil, and Visita penitenciaria. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Certificado de antecedentes",
+          "description": "Certificado de antecedentes is a live service of Ministerio de Justicia, Culto e Instituciones Penitenciarias (Justice and Worship). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Acta del registro civil",
+          "description": "Acta del registro civil is a live service of Ministerio de Justicia, Culto e Instituciones Penitenciarias (Justice and Worship). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Visita penitenciaria",
+          "description": "Visita penitenciaria is a live service of Ministerio de Justicia, Culto e Instituciones Penitenciarias (Justice and Worship). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Certificado de antecedentes file was sent back because the name on the form does not match the civil register used by Ministerio de Justicia, Culto e Instituciones Penitenciarias (Justice and Worship).",
+        "The receipt for Acta del registro civil is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Visita penitenciaria without travelling twice."
+      ],
+      "documentTips": [
+        "For Certificado de antecedentes, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Acta del registro civil, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificado de antecedentes",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Justicia, Culto e Instituciones Penitenciarias (Justice and Worship). Ask whether Certificado de antecedentes is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Certificado de antecedentes with the name and date already held for Acta del registro civil."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Visita penitenciaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defensa",
+      "name": "Ministerio de Defensa Nacional (Defence)",
+      "description": "Ministerio de Defensa Nacional (Defence) is the desk residents of República de Guinea Ecuatorial use for Registro militar, Reservista, and Autorización de zona. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Registro militar",
+          "description": "Registro militar is a live service of Ministerio de Defensa Nacional (Defence). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reservista",
+          "description": "Reservista is a live service of Ministerio de Defensa Nacional (Defence). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorización de zona",
+          "description": "Autorización de zona is a live service of Ministerio de Defensa Nacional (Defence). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro militar file was sent back because the name on the form does not match the civil register used by Ministerio de Defensa Nacional (Defence).",
+        "The receipt for Reservista is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorización de zona without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro militar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reservista, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro militar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Defensa Nacional (Defence). Ask whether Registro militar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro militar with the name and date already held for Reservista."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorización de zona."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hacienda",
+      "name": "Ministerio de Hacienda y Presupuestos (Finance and Budgets)",
+      "description": "Ministerio de Hacienda y Presupuestos (Finance and Budgets) is the desk residents of República de Guinea Ecuatorial use for Número de identificación fiscal, Declaración tributaria, and Certificado de solvencia. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Número de identificación fiscal",
+          "description": "Número de identificación fiscal is a live service of Ministerio de Hacienda y Presupuestos (Finance and Budgets). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Declaración tributaria",
+          "description": "Declaración tributaria is a live service of Ministerio de Hacienda y Presupuestos (Finance and Budgets). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificado de solvencia",
+          "description": "Certificado de solvencia is a live service of Ministerio de Hacienda y Presupuestos (Finance and Budgets). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Número de identificación fiscal file was sent back because the name on the form does not match the civil register used by Ministerio de Hacienda y Presupuestos (Finance and Budgets).",
+        "The receipt for Declaración tributaria is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Certificado de solvencia without travelling twice."
+      ],
+      "documentTips": [
+        "For Número de identificación fiscal, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Declaración tributaria, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Número de identificación fiscal",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Hacienda y Presupuestos (Finance and Budgets). Ask whether Número de identificación fiscal is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Número de identificación fiscal with the name and date already held for Declaración tributaria."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Certificado de solvencia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "planificacion",
+      "name": "Ministerio de Planificación y Diversificación Económica (Planning)",
+      "description": "Ministerio de Planificación y Diversificación Económica (Planning) is the desk residents of República de Guinea Ecuatorial use for Plan nacional, Proyecto de diversificación, and Banco de proyectos. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Plan nacional",
+          "description": "Plan nacional is a live service of Ministerio de Planificación y Diversificación Económica (Planning). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Proyecto de diversificación",
+          "description": "Proyecto de diversificación is a live service of Ministerio de Planificación y Diversificación Económica (Planning). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Banco de proyectos",
+          "description": "Banco de proyectos is a live service of Ministerio de Planificación y Diversificación Económica (Planning). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Plan nacional file was sent back because the name on the form does not match the civil register used by Ministerio de Planificación y Diversificación Económica (Planning).",
+        "The receipt for Proyecto de diversificación is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Banco de proyectos without travelling twice."
+      ],
+      "documentTips": [
+        "For Plan nacional, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Proyecto de diversificación, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Plan nacional",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Planificación y Diversificación Económica (Planning). Ask whether Plan nacional is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Plan nacional with the name and date already held for Proyecto de diversificación."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Banco de proyectos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "juventud",
+      "name": "Ministerio de Juventud y Deportes (Youth and Sports)",
+      "description": "Ministerio de Juventud y Deportes (Youth and Sports) is the desk residents of República de Guinea Ecuatorial use for Carné joven, Registro de club, and Casa de la juventud. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Carné joven",
+          "description": "Carné joven is a live service of Ministerio de Juventud y Deportes (Youth and Sports). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de club",
+          "description": "Registro de club is a live service of Ministerio de Juventud y Deportes (Youth and Sports). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Casa de la juventud",
+          "description": "Casa de la juventud is a live service of Ministerio de Juventud y Deportes (Youth and Sports). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné joven file was sent back because the name on the form does not match the civil register used by Ministerio de Juventud y Deportes (Youth and Sports).",
+        "The receipt for Registro de club is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Casa de la juventud without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné joven, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Registro de club, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné joven",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Juventud y Deportes (Youth and Sports). Ask whether Carné joven is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné joven with the name and date already held for Registro de club."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Casa de la juventud."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "salud",
+      "name": "Ministerio de Sanidad y Bienestar Social (Health and Social Welfare)",
+      "description": "Ministerio de Sanidad y Bienestar Social (Health and Social Welfare) is the desk residents of República de Guinea Ecuatorial use for Carné de vacunación, Ficha del hospital regional, and Ayuda de bienestar social. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Carné de vacunación",
+          "description": "Carné de vacunación is a live service of Ministerio de Sanidad y Bienestar Social (Health and Social Welfare). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ficha del hospital regional",
+          "description": "Ficha del hospital regional is a live service of Ministerio de Sanidad y Bienestar Social (Health and Social Welfare). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ayuda de bienestar social",
+          "description": "Ayuda de bienestar social is a live service of Ministerio de Sanidad y Bienestar Social (Health and Social Welfare). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné de vacunación file was sent back because the name on the form does not match the civil register used by Ministerio de Sanidad y Bienestar Social (Health and Social Welfare).",
+        "The receipt for Ficha del hospital regional is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ayuda de bienestar social without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné de vacunación, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ficha del hospital regional, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné de vacunación",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Sanidad y Bienestar Social (Health and Social Welfare). Ask whether Carné de vacunación is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné de vacunación with the name and date already held for Ficha del hospital regional."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ayuda de bienestar social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "obras",
+      "name": "Ministerio de Obras Públicas, Vivienda y Urbanismo (Public Works and Housing)",
+      "description": "Ministerio de Obras Públicas, Vivienda y Urbanismo (Public Works and Housing) is the desk residents of República de Guinea Ecuatorial use for Licencia de obra, Vivienda social, and Queja de carretera. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Licencia de obra",
+          "description": "Licencia de obra is a live service of Ministerio de Obras Públicas, Vivienda y Urbanismo (Public Works and Housing). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vivienda social",
+          "description": "Vivienda social is a live service of Ministerio de Obras Públicas, Vivienda y Urbanismo (Public Works and Housing). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Queja de carretera",
+          "description": "Queja de carretera is a live service of Ministerio de Obras Públicas, Vivienda y Urbanismo (Public Works and Housing). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de obra file was sent back because the name on the form does not match the civil register used by Ministerio de Obras Públicas, Vivienda y Urbanismo (Public Works and Housing).",
+        "The receipt for Vivienda social is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Queja de carretera without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de obra, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vivienda social, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de obra",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Obras Públicas, Vivienda y Urbanismo (Public Works and Housing). Ask whether Licencia de obra is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de obra with the name and date already held for Vivienda social."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Queja de carretera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trabajo",
+      "name": "Ministerio de Trabajo, Fomento del Empleo y Seguridad Social (Labour and Social Security)",
+      "description": "Ministerio de Trabajo, Fomento del Empleo y Seguridad Social (Labour and Social Security) is the desk residents of República de Guinea Ecuatorial use for Contrato de trabajo, Afiliación a la seguridad social, and Inspección de trabajo. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Contrato de trabajo",
+          "description": "Contrato de trabajo is a live service of Ministerio de Trabajo, Fomento del Empleo y Seguridad Social (Labour and Social Security). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Afiliación a la seguridad social",
+          "description": "Afiliación a la seguridad social is a live service of Ministerio de Trabajo, Fomento del Empleo y Seguridad Social (Labour and Social Security). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Inspección de trabajo",
+          "description": "Inspección de trabajo is a live service of Ministerio de Trabajo, Fomento del Empleo y Seguridad Social (Labour and Social Security). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Contrato de trabajo file was sent back because the name on the form does not match the civil register used by Ministerio de Trabajo, Fomento del Empleo y Seguridad Social (Labour and Social Security).",
+        "The receipt for Afiliación a la seguridad social is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Inspección de trabajo without travelling twice."
+      ],
+      "documentTips": [
+        "For Contrato de trabajo, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Afiliación a la seguridad social, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrato de trabajo",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Trabajo, Fomento del Empleo y Seguridad Social (Labour and Social Security). Ask whether Contrato de trabajo is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Contrato de trabajo with the name and date already held for Afiliación a la seguridad social."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Inspección de trabajo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agricultura",
+      "name": "Ministerio de Agricultura, Ganadería y Desarrollo Rural (Agriculture)",
+      "description": "Ministerio de Agricultura, Ganadería y Desarrollo Rural (Agriculture) is the desk residents of República de Guinea Ecuatorial use for Carné de productor, Insumo agrícola, and Guía pecuaria. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Carné de productor",
+          "description": "Carné de productor is a live service of Ministerio de Agricultura, Ganadería y Desarrollo Rural (Agriculture). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Insumo agrícola",
+          "description": "Insumo agrícola is a live service of Ministerio de Agricultura, Ganadería y Desarrollo Rural (Agriculture). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Guía pecuaria",
+          "description": "Guía pecuaria is a live service of Ministerio de Agricultura, Ganadería y Desarrollo Rural (Agriculture). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné de productor file was sent back because the name on the form does not match the civil register used by Ministerio de Agricultura, Ganadería y Desarrollo Rural (Agriculture).",
+        "The receipt for Insumo agrícola is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Guía pecuaria without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné de productor, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Insumo agrícola, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné de productor",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Agricultura, Ganadería y Desarrollo Rural (Agriculture). Ask whether Carné de productor is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné de productor with the name and date already held for Insumo agrícola."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Guía pecuaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pesca",
+      "name": "Ministerio de Pesca y Recursos Hídricos (Fisheries and Water)",
+      "description": "Ministerio de Pesca y Recursos Hídricos (Fisheries and Water) is the desk residents of República de Guinea Ecuatorial use for Licencia de pesca, Autorización de desembarque, and Captación de agua. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "Licencia de pesca",
+          "description": "Licencia de pesca is a live service of Ministerio de Pesca y Recursos Hídricos (Fisheries and Water). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorización de desembarque",
+          "description": "Autorización de desembarque is a live service of Ministerio de Pesca y Recursos Hídricos (Fisheries and Water). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Captación de agua",
+          "description": "Captación de agua is a live service of Ministerio de Pesca y Recursos Hídricos (Fisheries and Water). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de pesca file was sent back because the name on the form does not match the civil register used by Ministerio de Pesca y Recursos Hídricos (Fisheries and Water).",
+        "The receipt for Autorización de desembarque is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Captación de agua without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de pesca, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Autorización de desembarque, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de pesca",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Pesca y Recursos Hídricos (Fisheries and Water). Ask whether Licencia de pesca is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de pesca with the name and date already held for Autorización de desembarque."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Captación de agua."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minas",
+      "name": "Ministerio de Minas e Hidrocarburos (Mines and Hydrocarbons)",
+      "description": "Ministerio de Minas e Hidrocarburos (Mines and Hydrocarbons) is the desk residents of República de Guinea Ecuatorial use for Contrato petrolero, Título minero, and Licencia de estación de servicio. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Contrato petrolero",
+          "description": "Contrato petrolero is a live service of Ministerio de Minas e Hidrocarburos (Mines and Hydrocarbons). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Título minero",
+          "description": "Título minero is a live service of Ministerio de Minas e Hidrocarburos (Mines and Hydrocarbons). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de estación de servicio",
+          "description": "Licencia de estación de servicio is a live service of Ministerio de Minas e Hidrocarburos (Mines and Hydrocarbons). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Contrato petrolero file was sent back because the name on the form does not match the civil register used by Ministerio de Minas e Hidrocarburos (Mines and Hydrocarbons).",
+        "The receipt for Título minero is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Licencia de estación de servicio without travelling twice."
+      ],
+      "documentTips": [
+        "For Contrato petrolero, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Título minero, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrato petrolero",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Minas e Hidrocarburos (Mines and Hydrocarbons). Ask whether Contrato petrolero is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Contrato petrolero with the name and date already held for Título minero."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Licencia de estación de servicio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "electricidad",
+      "name": "Ministerio de Electricidad y Energías Renovables (Electricity and Renewable Energy)",
+      "description": "Ministerio de Electricidad y Energías Renovables (Electricity and Renewable Energy) is the desk residents of República de Guinea Ecuatorial use for Conexión eléctrica, Reclamación de factura, and Permiso de energía renovable. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Conexión eléctrica",
+          "description": "Conexión eléctrica is a live service of Ministerio de Electricidad y Energías Renovables (Electricity and Renewable Energy). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reclamación de factura",
+          "description": "Reclamación de factura is a live service of Ministerio de Electricidad y Energías Renovables (Electricity and Renewable Energy). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Permiso de energía renovable",
+          "description": "Permiso de energía renovable is a live service of Ministerio de Electricidad y Energías Renovables (Electricity and Renewable Energy). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Conexión eléctrica file was sent back because the name on the form does not match the civil register used by Ministerio de Electricidad y Energías Renovables (Electricity and Renewable Energy).",
+        "The receipt for Reclamación de factura is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Permiso de energía renovable without travelling twice."
+      ],
+      "documentTips": [
+        "For Conexión eléctrica, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reclamación de factura, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Conexión eléctrica",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Electricidad y Energías Renovables (Electricity and Renewable Energy). Ask whether Conexión eléctrica is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Conexión eléctrica with the name and date already held for Reclamación de factura."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Permiso de energía renovable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "informacion",
+      "name": "Ministerio de Información, Prensa y Radio (Information and Radio)",
+      "description": "Ministerio de Información, Prensa y Radio (Information and Radio) is the desk residents of República de Guinea Ecuatorial use for Acreditación de prensa, Licencia de radio, and Derecho de rectificación. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "Acreditación de prensa",
+          "description": "Acreditación de prensa is a live service of Ministerio de Información, Prensa y Radio (Information and Radio). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de radio",
+          "description": "Licencia de radio is a live service of Ministerio de Información, Prensa y Radio (Information and Radio). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Derecho de rectificación",
+          "description": "Derecho de rectificación is a live service of Ministerio de Información, Prensa y Radio (Information and Radio). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Acreditación de prensa file was sent back because the name on the form does not match the civil register used by Ministerio de Información, Prensa y Radio (Information and Radio).",
+        "The receipt for Licencia de radio is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Derecho de rectificación without travelling twice."
+      ],
+      "documentTips": [
+        "For Acreditación de prensa, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licencia de radio, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Acreditación de prensa",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Información, Prensa y Radio (Information and Radio). Ask whether Acreditación de prensa is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Acreditación de prensa with the name and date already held for Licencia de radio."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Derecho de rectificación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "asuntos-sociales",
+      "name": "Ministerio de Asuntos Sociales e Igualdad de Género (Social Affairs and Gender Equality)",
+      "description": "Ministerio de Asuntos Sociales e Igualdad de Género (Social Affairs and Gender Equality) is the desk residents of República de Guinea Ecuatorial use for Ayuda social, Ruta de violencia, and Programa de igualdad. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Ayuda social",
+          "description": "Ayuda social is a live service of Ministerio de Asuntos Sociales e Igualdad de Género (Social Affairs and Gender Equality). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ruta de violencia",
+          "description": "Ruta de violencia is a live service of Ministerio de Asuntos Sociales e Igualdad de Género (Social Affairs and Gender Equality). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Programa de igualdad",
+          "description": "Programa de igualdad is a live service of Ministerio de Asuntos Sociales e Igualdad de Género (Social Affairs and Gender Equality). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ayuda social file was sent back because the name on the form does not match the civil register used by Ministerio de Asuntos Sociales e Igualdad de Género (Social Affairs and Gender Equality).",
+        "The receipt for Ruta de violencia is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Programa de igualdad without travelling twice."
+      ],
+      "documentTips": [
+        "For Ayuda social, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ruta de violencia, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ayuda social",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Asuntos Sociales e Igualdad de Género (Social Affairs and Gender Equality). Ask whether Ayuda social is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ayuda social with the name and date already held for Ruta de violencia."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Programa de igualdad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transporte",
+      "name": "Ministerio de Transportes, Correos y Nuevas Tecnologías (Transport, Posts and New Technologies)",
+      "description": "Ministerio de Transportes, Correos y Nuevas Tecnologías (Transport, Posts and New Technologies) is the desk residents of República de Guinea Ecuatorial use for Licencia de conducir, Apartado postal, and Registro de SIM. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Bus",
+      "services": [
+        {
+          "name": "Licencia de conducir",
+          "description": "Licencia de conducir is a live service of Ministerio de Transportes, Correos y Nuevas Tecnologías (Transport, Posts and New Technologies). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apartado postal",
+          "description": "Apartado postal is a live service of Ministerio de Transportes, Correos y Nuevas Tecnologías (Transport, Posts and New Technologies). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de SIM",
+          "description": "Registro de SIM is a live service of Ministerio de Transportes, Correos y Nuevas Tecnologías (Transport, Posts and New Technologies). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de conducir file was sent back because the name on the form does not match the civil register used by Ministerio de Transportes, Correos y Nuevas Tecnologías (Transport, Posts and New Technologies).",
+        "The receipt for Apartado postal is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registro de SIM without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de conducir, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apartado postal, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de conducir",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Transportes, Correos y Nuevas Tecnologías (Transport, Posts and New Technologies). Ask whether Licencia de conducir is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de conducir with the name and date already held for Apartado postal."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registro de SIM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "funcion-publica",
+      "name": "Ministerio de Función Pública y Reforma Administrativa (Public Service)",
+      "description": "Ministerio de Función Pública y Reforma Administrativa (Public Service) is the desk residents of República de Guinea Ecuatorial use for Oposición, Número de funcionario, and Ascenso. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Oposición",
+          "description": "Oposición is a live service of Ministerio de Función Pública y Reforma Administrativa (Public Service). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Número de funcionario",
+          "description": "Número de funcionario is a live service of Ministerio de Función Pública y Reforma Administrativa (Public Service). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ascenso",
+          "description": "Ascenso is a live service of Ministerio de Función Pública y Reforma Administrativa (Public Service). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Oposición file was sent back because the name on the form does not match the civil register used by Ministerio de Función Pública y Reforma Administrativa (Public Service).",
+        "The receipt for Número de funcionario is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ascenso without travelling twice."
+      ],
+      "documentTips": [
+        "For Oposición, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Número de funcionario, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Oposición",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Función Pública y Reforma Administrativa (Public Service). Ask whether Oposición is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Oposición with the name and date already held for Número de funcionario."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ascenso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "comercio",
+      "name": "Ministerio de Comercio, Industria y Promoción Empresarial (Trade and Industry)",
+      "description": "Ministerio de Comercio, Industria y Promoción Empresarial (Trade and Industry) is the desk residents of República de Guinea Ecuatorial use for Registro mercantil, Licencia de importación, and Promoción empresarial. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Registro mercantil",
+          "description": "Registro mercantil is a live service of Ministerio de Comercio, Industria y Promoción Empresarial (Trade and Industry). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de importación",
+          "description": "Licencia de importación is a live service of Ministerio de Comercio, Industria y Promoción Empresarial (Trade and Industry). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Promoción empresarial",
+          "description": "Promoción empresarial is a live service of Ministerio de Comercio, Industria y Promoción Empresarial (Trade and Industry). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro mercantil file was sent back because the name on the form does not match the civil register used by Ministerio de Comercio, Industria y Promoción Empresarial (Trade and Industry).",
+        "The receipt for Licencia de importación is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Promoción empresarial without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro mercantil, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licencia de importación, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro mercantil",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Comercio, Industria y Promoción Empresarial (Trade and Industry). Ask whether Registro mercantil is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro mercantil with the name and date already held for Licencia de importación."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Promoción empresarial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aviacion",
+      "name": "Ministerio de Aviación Civil (Civil Aviation)",
+      "description": "Ministerio de Aviación Civil (Civil Aviation) is the desk residents of República de Guinea Ecuatorial use for Licencia de operador aéreo, Registro de aeronave, and Permiso de aeródromo. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Licencia de operador aéreo",
+          "description": "Licencia de operador aéreo is a live service of Ministerio de Aviación Civil (Civil Aviation). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de aeronave",
+          "description": "Registro de aeronave is a live service of Ministerio de Aviación Civil (Civil Aviation). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Permiso de aeródromo",
+          "description": "Permiso de aeródromo is a live service of Ministerio de Aviación Civil (Civil Aviation). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de operador aéreo file was sent back because the name on the form does not match the civil register used by Ministerio de Aviación Civil (Civil Aviation).",
+        "The receipt for Registro de aeronave is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Permiso de aeródromo without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de operador aéreo, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Registro de aeronave, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de operador aéreo",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Aviación Civil (Civil Aviation). Ask whether Licencia de operador aéreo is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de operador aéreo with the name and date already held for Registro de aeronave."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Permiso de aeródromo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cultura",
+      "name": "Ministerio de Cultura, Turismo y Promoción Artesanal (Culture, Tourism and Crafts)",
+      "description": "Ministerio de Cultura, Turismo y Promoción Artesanal (Culture, Tourism and Crafts) is the desk residents of República de Guinea Ecuatorial use for Licencia turística, Registro de artesano, and Declaratoria cultural. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Licencia turística",
+          "description": "Licencia turística is a live service of Ministerio de Cultura, Turismo y Promoción Artesanal (Culture, Tourism and Crafts). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de artesano",
+          "description": "Registro de artesano is a live service of Ministerio de Cultura, Turismo y Promoción Artesanal (Culture, Tourism and Crafts). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Declaratoria cultural",
+          "description": "Declaratoria cultural is a live service of Ministerio de Cultura, Turismo y Promoción Artesanal (Culture, Tourism and Crafts). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia turística file was sent back because the name on the form does not match the civil register used by Ministerio de Cultura, Turismo y Promoción Artesanal (Culture, Tourism and Crafts).",
+        "The receipt for Registro de artesano is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Declaratoria cultural without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia turística, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Registro de artesano, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia turística",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Cultura, Turismo y Promoción Artesanal (Culture, Tourism and Crafts). Ask whether Licencia turística is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia turística with the name and date already held for Registro de artesano."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Declaratoria cultural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministerio del Interior y Corporaciones Locales (Interior and Local Corporations)",
+      "description": "Ministerio del Interior y Corporaciones Locales (Interior and Local Corporations) is the desk residents of República de Guinea Ecuatorial use for Acta municipal, Corporación local, and Censo de barrio. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Acta municipal",
+          "description": "Acta municipal is a live service of Ministerio del Interior y Corporaciones Locales (Interior and Local Corporations). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Corporación local",
+          "description": "Corporación local is a live service of Ministerio del Interior y Corporaciones Locales (Interior and Local Corporations). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Censo de barrio",
+          "description": "Censo de barrio is a live service of Ministerio del Interior y Corporaciones Locales (Interior and Local Corporations). The counter in República de Guinea Ecuatorial records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Acta municipal file was sent back because the name on the form does not match the civil register used by Ministerio del Interior y Corporaciones Locales (Interior and Local Corporations).",
+        "The receipt for Corporación local is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Censo de barrio without travelling twice."
+      ],
+      "documentTips": [
+        "For Acta municipal, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Corporación local, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Acta municipal",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Interior y Corporaciones Locales (Interior and Local Corporations). Ask whether Acta municipal is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Acta municipal with the name and date already held for Corporación local."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Censo de barrio."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
